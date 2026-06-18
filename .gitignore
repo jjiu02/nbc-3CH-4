@@ -1,0 +1,14 @@
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.vsidx
+*.dtbcache.v2
+*.VC.db
+*.sln
+*.suo
+Content/StarterContent/
+Content/__ExternalActors__/
+Content/__ExternalObjects__/
